@@ -7,7 +7,8 @@ import InputForm from "../CustomInput";
 
 const CustomForm = () => {
   const {control, handleSubmit, formState: {errors}} = useForm<FormValues>({
-    resolver: zodResolver(schema)
+    resolver: zodResolver(schema),
+    mode: "onBlur"
     });
     const onSubmit:SubmitHandler<FormValues> = (data) => {
         console.log(data);
